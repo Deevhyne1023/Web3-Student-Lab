@@ -14,6 +14,8 @@ import subprocess
 import sys
 import time
 
+import utils.transport
+import utils.session
 PRIMARY_CATALOG = "/Users/mac/.gemini/antigravity-ide/brain/b12f362d-2d85-4236-9469-cafae12b4a7b/mvp_production_100_hard_issues.md"
 EXTENSION_CATALOG = "/Users/mac/.gemini/antigravity-ide/brain/b12f362d-2d85-4236-9469-cafae12b4a7b/mvp_production_30_more_hard_issues.md"
 
